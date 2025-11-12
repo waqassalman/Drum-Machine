@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Drum-Machine/static/css/main.ddfc3ce6.css",
+    "main.js": "/Drum-Machine/static/js/main.f1ae5251.js",
+    "static/js/453.3aa530e0.chunk.js": "/Drum-Machine/static/js/453.3aa530e0.chunk.js",
+    "index.html": "/Drum-Machine/index.html",
+    "main.ddfc3ce6.css.map": "/Drum-Machine/static/css/main.ddfc3ce6.css.map",
+    "main.f1ae5251.js.map": "/Drum-Machine/static/js/main.f1ae5251.js.map",
+    "453.3aa530e0.chunk.js.map": "/Drum-Machine/static/js/453.3aa530e0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ddfc3ce6.css",
+    "static/js/main.f1ae5251.js"
+  ]
+}
